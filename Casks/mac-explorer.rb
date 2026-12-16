@@ -1,6 +1,6 @@
 cask "mac-explorer" do
-  version "1.12.0"
-  sha256 "d4e1f66c2e5be5d6dbba0a4b7d8e5423488f8be896a25fb4405d30598ecd122c"
+  version "1.13.0"
+  sha256 "1910f6f4eebbbc7f8b639422b6c304cba4b4326fbf102548800039244b07e1c9"
 
   language "zh-Hans" do
     "zh-Hans"
